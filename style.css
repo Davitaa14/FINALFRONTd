@@ -1,0 +1,125 @@
+:root {
+  --brand: #00c46a;
+  --dark: #2d3439;
+  --light: #eee;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.header {
+  background: var(--dark);
+  padding: 1rem;
+}
+
+.logo-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  height: 40px;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  display: flex;
+  height: calc(100vh - 120px);
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 300px;
+  background: var(--dark);
+  color: white;
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+.sidebar.active {
+  display: block;
+}
+
+/* MAP */
+#map {
+  flex: 1;
+  height: 100%;
+  width: 100%;
+}
+
+/* FORMS */
+.form input,
+.form select,
+#loginForm input {
+  width: 100%;
+  padding: 0.5rem;
+  margin: 0.3rem 0;
+}
+
+.form__btn,
+#loginForm button {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+/* WORKOUTS */
+.workouts li {
+  background: #444;
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 0.5rem;
+}
+
+/* BURGER */
+.burger {
+  font-size: 2rem;
+  background: none;
+  border: none;
+  color: white;
+  display: none;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .burger {
+    display: block;
+  }
+
+  .sidebar {
+    display: none;
+    position: absolute;
+    z-index: 10;
+    height: 100%;
+  }
+}
+
